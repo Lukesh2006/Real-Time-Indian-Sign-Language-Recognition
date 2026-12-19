@@ -1,1 +1,14 @@
-List of  images
+List of images
+
+system_architecture.png      - three-tier architecture: browser (MediaPipe, avatar, speech), Vercel function, Supabase
+recognition_pipeline.png     - from a 2.5 s clip to match / was-this-X / not-recognized, with the gate and learning loop
+output1_teach_a_sign.jpg     - Teach mode: a clip of THANK YOU passing the reliability gate and being saved
+output2_recognize.jpg        - Recognize mode: HELLO suggested with the confidence bar and the ranking of nearest signs
+output3_show_a_sign_tamil.png - Show-a-sign mode on the live site in Tamil: word chips, voice button, 3D avatar
+output4_avatar_captions.jpg  - The avatar signing a typed Tamil sentence; captions grey out words that are not signed
+output5_live_mode.jpg        - Live mode detecting a sign while the person keeps signing
+flowchart1_using_the_system.png   - overall use: account, permissions, language, the four modes
+flowchart2_teach_a_sign.png       - teaching with the reliability gate (reject / ask / save, 3 clips)
+flowchart3_recognize_and_learn.png - recognition bands and the learning loop from the user's answer
+flowchart4_live_mode.png          - live segmentation loop (motion start, pause, length check, chips)
+flowchart5_show_a_sign.png        - text or speech to ISL: fillers, taught words, ISL order, avatar or clip
